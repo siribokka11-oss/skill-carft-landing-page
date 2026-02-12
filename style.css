@@ -1,0 +1,120 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#020b3a,#081a6b,#020b3a);
+  color:white;
+}
+
+/* NAVBAR */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:18px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,0.3);
+  backdrop-filter: blur(10px);
+  z-index:1000;
+  transition:0.3s;
+}
+
+header.scrolled{
+  background:rgba(0,0,0,0.6);
+}
+
+.logo{
+  font-size:22px;
+  font-weight:bold;
+}
+
+nav a{
+  margin-left:25px;
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+  color:#27e0ff;
+}
+
+/* SECTIONS */
+.section{
+  min-height:100vh;
+  padding:140px 60px;
+  text-align:center;
+}
+
+/* HOME */
+.home h1{
+  font-size:36px;
+}
+
+.home p{
+  color:#cfd8ff;
+  margin:10px 0 20px;
+}
+
+button{
+  padding:12px 30px;
+  border:none;
+  border-radius:25px;
+  background:#27e0ff;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* ABOUT */
+.about p{
+  max-width:800px;
+  margin:10px auto 30px;
+  color:#cfd8ff;
+}
+
+.badges{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.badges span{
+  padding:10px 20px;
+  background:rgba(255,255,255,0.12);
+  border-radius:20px;
+}
+
+/* SERVICES */
+.cards{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+}
+
+.card{
+  padding:20px;
+  min-width:200px;
+  background:rgba(255,255,255,0.12);
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover{
+  background:rgba(39,224,255,0.3);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  header{
+    padding:15px 25px;
+  }
+}
